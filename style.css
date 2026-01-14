@@ -21,7 +21,7 @@ body{
     color: #424242;
 }
 /* dark 03 */
-.text-light-gray{
+.text_light_gray{
     color: #727272;
 }
 .bg-light{
@@ -105,7 +105,41 @@ main > section{
 #Quick-list{
     font-weight: 500;
 }
+/* feature section requred style */
+#feature_section_title{
+    border-left:5px solid #FF900E ;
+    padding-left:  20px;
+}
+.feature_card {
+     padding: 30px;
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+    border-radius: 8px;
+    }
+.features{
+    gap: 140px;
+}
+.feature_card .feature_title{
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+#experience_bage{
+    padding:45px 42px ;
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-top: -100px;
+    margin-left: -100px;
+}
+#experience_year{
+    font-size: 4rem;
+    font-weight: 700;
+}
 
+.feature_architect img{
+     width: 100%;
+}
 /* some facts related style */
 .fact-card{
     border: 1px solid #FF900E;
@@ -153,7 +187,7 @@ main > section{
 
 /* responsive media query */
 @media screen and (max-width:576px) {
-    .navbar, .nav-links, .teams{
+    .navbar, .nav-links, .teams ,.features{
         flex-direction: column;
     }
     .team-img-containe , .facts-container , .sponsor_companies{
@@ -170,11 +204,18 @@ main > section{
     .our-features{
         margin-left: 20px;
     }
+    #experience_bage{
+        margin-top: 20px;
+        margin-left: 20px;
+    }
 }
+
+
+
 
 /* medium size device */
 @media screen and (min-width:576px) and (max-width:992px) {
-    .teams{
+    .teams , .features{
         flex-direction: column;
     }
     .our-features{
@@ -184,5 +225,9 @@ main > section{
         grid-template-columns: repeat(2, 1fr);
         gap: 50px;
         justify-items: center;
+    }
+      #experience_bage{
+        margin-top: 20px;
+        margin-left: 20px;
     }
 }
